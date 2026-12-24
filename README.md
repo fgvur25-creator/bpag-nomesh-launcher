@@ -1,4 +1,4 @@
-# BPAG Launcher (VODKA No-Mesh v0.8.11 · Thai Edition)
+﻿# BPAG Launcher (VODKA No-Mesh v0.8.11 · Thai Edition)
 
 รันเชอร์ภาษาไทยธีม **ม่วงดำ (Purple-Black)** สำหรับ **VODKA No-Mesh** พร้อมตัวเลือกดาวน์โหลดและสลับหลายเวอร์ชันจาก GitHub, คลังม็อด 1 คลิกครบชุด, ระบบแปลไทยสำหรับ **Menyoo DX12**, และตัวติดตั้ง `BPAG-Setup.exe`
 
@@ -6,7 +6,7 @@
 > สงวนลิขสิทธิ์ ไม่อนุญาตให้นำไฟล์ โปรแกรม โลโก้ หรือชุดแปลภาษาไทยไปดัดแปลง เปลี่ยนชื่อ แอบอ้างเป็นผลงานของตนเอง หรือแจกจ่ายซ้ำโดยไม่ได้รับอนุญาต
 
 ## ดาวน์โหลดไปใช้งาน
-- ดาวน์โหลดไฟล์ติดตั้ง **`BPAG-Setup.exe`** ได้ที่หน้า [**GitHub Releases (v1.0.0)**](https://github.com/fgvur25-creator/bpag-nomesh-launcher/releases/latest)
+- ดาวน์โหลดไฟล์ติดตั้ง **`BPAG-Setup.exe`** ได้ที่หน้า [**GitHub Releases (v1.0.1)**](https://github.com/fgvur25-creator/bpag-nomesh-launcher/releases/latest)
 - หลังติดตั้งจะมีทางลัดบน **Desktop**, **Start Menu** และสามารถพิมพ์ **`BPAG`** เพื่อค้นหาใน **Windows Search** ได้ทันที
 
 ## ฟีเจอร์หลัก
@@ -19,3 +19,4 @@
   - ติดตั้ง **ม็อดภาษาไทย (BPAG ThaiMod)** พร้อมใช้งานทันที
   - คลังม็อดติดตั้ง 1 คลิก: **Menyoo DX12 (พร้อม UI ภาษาไทย `th-TH.json` + ฟอนต์ไทย LeelawUI)**, **4PlayersCoop**, **Fight Club**, **Homestead**, **Kerosene**, **Leonida Exchange**, **Persistent Cars**, **Real Garages VI**, **Spotify Radio**, และ **SixM Online**
   - เครื่องมือระบบ: **NVIDIA 1 GiB Shader Heap**, **Windows HAGS**, **TdrDelay = 10s**, สร้างทางลัด Windows และ Console Log สด
+
